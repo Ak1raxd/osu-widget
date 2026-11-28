@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">osu! Widget</string>
+    <string name="developer_credit">Разработчик: Akira</string>
+
+    <string name="tab_profile">Профиль</string>
+    <string name="tab_appearance">Внешний вид</string>
+    <string name="label_mode">Режим</string>
+    <string name="hint_username">Никнейм или ID</string>
+    <string name="save">Сохранить</string>
+    <string name="refresh_stats">Обновить статы</string>
+    <string name="nickname_required">Введи ник</string>
+    <string name="saved">Сохранено</string>
+    <string name="loading">Загрузка…</string>
+    <string name="done">Готово</string>
+    <string name="updated_at">Обновлено: %1$s</string>
+    <string name="error_prefix">Ошибка: %1$s</string>
+    <string name="not_configured">Ещё не настроено</string>
+
+    <string name="appearance_format">Размер виджета</string>
+    <string name="format_wide">4×2</string>
+    <string name="format_small">2×2</string>
+    <string name="appearance_stats">Какие статы показывать</string>
+    <string name="appearance_preset">Внешний вид</string>
+    <string name="appearance_theme">Тема</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="appearance_language">Язык</string>
+    <string name="language_en">English</string>
+    <string name="language_ru">Русский</string>
+    <string name="font_size">Размер шрифта</string>
+    <string name="font_s">S</string>
+    <string name="font_m">M</string>
+    <string name="font_l">L</string>
+    <string name="capacity_ok">Выбрано %1$d из %2$d</string>
+    <string name="capacity_over">Выбрано %1$d, помещается %2$d — лишние скроются. Убери пару или уменьши шрифт.</string>
+    <string name="capacity_warning">Помещается только %1$d стат, выбрано %2$d — лишние скроются.</string>
+    <string name="appearance_note">Изменения применяются сразу.</string>
+
+    <string name="stat_pp">PP</string>
+    <string name="stat_avatar">Аватарка</string>
+    <string name="stat_best_pp">Топ плей PP</string>
+    <string name="stat_play_time">Время в игре</string>
+    <string name="stat_global_rank">Глобальный ранг</string>
+    <string name="stat_country_rank">Ранг в стране</string>
+    <string name="stat_accuracy">Точность</string>
+    <string name="stat_play_count">Кол-во игр</string>
+    <string name="stat_level">Уровень</string>
+    <string name="stat_total_score">Всего очков</string>
+    <string name="stat_ranked_score">Рейтинговых очков</string>
+    <string name="stat_total_hits">Всего хитов</string>
+    <string name="stat_max_combo">Макс. комбо</string>
+    <string name="stat_replays">Просмотры реплеев</string>
+    <string name="stat_grade_ss">SS</string>
+    <string name="stat_grade_ssh">SSH</string>
+    <string name="stat_grade_s">S</string>
+    <string name="stat_grade_a">A</string>
+
+    <string name="widget_label_wide">osu! Статы (4×2)</string>
+    <string name="widget_label_small">osu! Статы (2×2)</string>
+    <string name="widget_description">Твои статы в osu! на главном экране</string>
+    <string name="widget_refresh">Обновить</string>
+    <string name="widget_empty_user">osu! stats</string>
+    <string name="widget_empty_hint">Введи ник в приложении</string>
+
+    <string name="onboarding_step">Шаг %1$d/%2$d</string>
+    <string name="onboarding_title_language">Выбери язык</string>
+    <string name="onboarding_title_theme">Выбери тему</string>
+    <string name="onboarding_title_stats">Выбери статы</string>
+    <string name="onboarding_title_format">Размер виджета</string>
+    <string name="onboarding_title_widget">Настройки виджета</string>
+    <string name="onboarding_subtitle_widget">Размер, шрифт и статы. Превью обновляется сразу.</string>
+    <string name="onboarding_title_preset">Выбери внешний вид</string>
+    <string name="onboarding_subtitle_language">Потом можно поменять в приложении.</string>
+    <string name="onboarding_subtitle_stats">Отметь все статы, которые хочешь видеть на виджете.</string>
+    <string name="onboarding_subtitle_format">Размер можно будет поменять позже в «Внешнем виде».</string>
+    <string name="onboarding_subtitle_preset">У каждой темы свои варианты.</string>
+    <string name="onboarding_format_warning">В 2×2 помещается только %1$d стат, а выбрано %2$d — лишние скроются. Убери пару или выбери 4×2.</string>
+    <string name="onboarding_stats_required">Выбери хотя бы один стат</string>
+    <string name="onboarding_back">Назад</string>
+    <string name="onboarding_next">Далее</string>
+    <string name="onboarding_finish">Готово</string>
+    <string name="onboarding_done">Всё готово!</string>
+</resources>

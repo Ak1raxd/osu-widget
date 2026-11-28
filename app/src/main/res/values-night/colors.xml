@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="osu_pink">#FF66AA</color>
+    <color name="osu_pink_dark">#D94D8C</color>
+    <color name="bg">#121212</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_muted">#A0FFFFFF</color>
+    <color name="text_faint">#66FFFFFF</color>
+    <color name="button_primary">#FF66AA</color>
+    <color name="button_primary_text">#FFFFFF</color>
+    <color name="button_secondary_bg">#1E1E1E</color>
+    <color name="button_secondary_text">#FF66AA</color>
+    <color name="widget_label">#A0FFFFFF</color>
+</resources>

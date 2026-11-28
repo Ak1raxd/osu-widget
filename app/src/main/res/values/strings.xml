@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">osu! Widget</string>
+    <string name="developer_credit">Developer: Akira</string>
+
+    <string name="tab_profile">Profile</string>
+    <string name="tab_appearance">Appearance</string>
+    <string name="label_mode">Mode</string>
+    <string name="hint_username">Nickname or ID</string>
+    <string name="save">Save</string>
+    <string name="refresh_stats">Refresh stats</string>
+    <string name="nickname_required">Enter a nickname</string>
+    <string name="saved">Saved</string>
+    <string name="loading">Loading…</string>
+    <string name="done">Done</string>
+    <string name="updated_at">Updated: %1$s</string>
+    <string name="error_prefix">Error: %1$s</string>
+    <string name="not_configured">Not configured yet</string>
+
+    <string name="appearance_format">Widget size</string>
+    <string name="format_wide">4×2</string>
+    <string name="format_small">2×2</string>
+    <string name="appearance_stats">Stats to show</string>
+    <string name="appearance_preset">Look</string>
+    <string name="appearance_theme">Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="appearance_language">Language</string>
+    <string name="language_en">English</string>
+    <string name="language_ru">Русский</string>
+    <string name="font_size">Font size</string>
+    <string name="font_s">S</string>
+    <string name="font_m">M</string>
+    <string name="font_l">L</string>
+    <string name="capacity_ok">Selected %1$d of %2$d</string>
+    <string name="capacity_over">Selected %1$d, fits %2$d — extras are hidden. Pick fewer or reduce font size.</string>
+    <string name="capacity_warning">Only %1$d stats fit here. You selected %2$d — extras will be hidden.</string>
+    <string name="appearance_note">Changes apply immediately.</string>
+
+    <string name="stat_pp">PP</string>
+    <string name="stat_avatar">Avatar</string>
+    <string name="stat_best_pp">Top play PP</string>
+    <string name="stat_play_time">Time played</string>
+    <string name="stat_global_rank">Global rank</string>
+    <string name="stat_country_rank">Country rank</string>
+    <string name="stat_accuracy">Accuracy</string>
+    <string name="stat_play_count">Play count</string>
+    <string name="stat_level">Level</string>
+    <string name="stat_total_score">Total score</string>
+    <string name="stat_ranked_score">Ranked score</string>
+    <string name="stat_total_hits">Total hits</string>
+    <string name="stat_max_combo">Max combo</string>
+    <string name="stat_replays">Replays watched</string>
+    <string name="stat_grade_ss">SS</string>
+    <string name="stat_grade_ssh">SSH</string>
+    <string name="stat_grade_s">S</string>
+    <string name="stat_grade_a">A</string>
+
+    <string name="widget_label_wide">osu! Stats (4×2)</string>
+    <string name="widget_label_small">osu! Stats (2×2)</string>
+    <string name="widget_description">Your osu! stats on the home screen</string>
+    <string name="widget_refresh">Refresh</string>
+    <string name="widget_empty_user">osu! stats</string>
+    <string name="widget_empty_hint">Add a nickname in the app</string>
+
+    <string name="onboarding_step">Step %1$d/%2$d</string>
+    <string name="onboarding_title_language">Choose language</string>
+    <string name="onboarding_title_theme">Choose theme</string>
+    <string name="onboarding_title_stats">Choose stats</string>
+    <string name="onboarding_title_format">Widget size</string>
+    <string name="onboarding_title_widget">Widget settings</string>
+    <string name="onboarding_subtitle_widget">Pick size, font and stats. The preview updates live.</string>
+    <string name="onboarding_title_preset">Pick a look</string>
+    <string name="onboarding_subtitle_language">You can change this later in the app.</string>
+    <string name="onboarding_subtitle_stats">Check every stat you want on the widget.</string>
+    <string name="onboarding_subtitle_format">You can change the size later in Appearance.</string>
+    <string name="onboarding_subtitle_preset">Each theme has its own looks.</string>
+    <string name="onboarding_format_warning">2×2 fits only %1$d stats. You selected %2$d — extras will be hidden. You can pick fewer or choose 4×2.</string>
+    <string name="onboarding_stats_required">Select at least one stat</string>
+    <string name="onboarding_back">Back</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_finish">Done</string>
+    <string name="onboarding_done">All set!</string>
+</resources>
